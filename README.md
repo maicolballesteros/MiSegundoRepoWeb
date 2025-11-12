@@ -1,20 +1,37 @@
-Ulibro Manizales - Repositorio de Ejemplo:
-Este es el repositorio inicial para el proyecto Ulibro Manizales, creado como material de apoyo para el curso de DevOps de la Universidad de Manizales.
+# ⚽ Noticias de Fútbol
 
-Propósito del Proyecto:
-Ulibro Manizales tiene como objetivo ser una plataforma web donde los estudiantes de la Universidad de Manizales puedan intercambiar sus libros de texto usados de manera fácil y segura.
+Una página web sencilla para mostrar **noticias y partidos de fútbol**.
 
-La versión actual en este repositorio corresponde a un Producto Mínimo Viable (MVP) estático, diseñado principalmente para practicar los flujos de trabajo de Git y DevOps, y para validar el interés inicial en la idea.
+---
 
-Cómo Empezar:
-Por ahora, este proyecto es una simple página web estática. No requiere pasos de instalación complejos.
+## 🏗️ Estructura del proyecto
 
-1. Clona este repositorio en tu máquina local usando el siguiente comando:
+---
 
-	git clone <URL_DEL_REPOSITORIO>
+## 🚀 Cómo usar
+1. Descarga o clona este repositorio.  
+2. Abre el archivo `index.html` en tu navegador.  
+3. Personaliza los contenidos en `index.html` (equipos, noticias, fechas).  
+4. Ajusta los estilos en `style.css` para darle tu toque personal.
 
-2. Navega a la carpeta del proyecto.
+---
 
-3. Abre el archivo index.html en tu navegador web preferido.
+## 🧩 Características
+- Diseño limpio y adaptable.  
+- Sección de próximos partidos.  
+- Sección de noticias destacadas.  
+- Fácil de expandir con JavaScript o base de datos.
 
-¡Y eso es todo! Ya puedes ver la página de inicio del proyecto.
+---
+
+## 💡 Ideas futuras
+- Agregar buscador de equipos o jugadores.  
+- Incluir resultados en tiempo real.  
+- Implementar panel de administración para subir noticias.
+
+---
+
+## 📜 Licencia
+Este proyecto es libre para usar y modificar con fines educativos o personales.
+
+© 2025 Noticias de Fútbol | Desarrollado por [Tu Nombre]
