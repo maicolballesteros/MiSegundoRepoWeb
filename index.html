@@ -3,20 +3,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ulibro Manizales</title>
-       <link rel="stylesheet" href="style.css">
+    <title>Fútbol Total</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
+    <header>
+        <h1>⚽ Fútbol Total</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Partidos</a></li>
+                <li><a href="#">Noticias</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+        <button id="modo-btn">🌙 Modo Oscuro</button>
+    </header>
 
-    <main class="container">
-        <h1>Ulibro Manizales</h1>
-        <p>¡Próximamente! La plataforma para intercambiar tus libros de texto usados de la Universidad de Manizales. Ahorra dinero, encuentra los libros que necesitas y dales una segunda vida a los que ya no usas.</p>
-        
-        <div class="cta-box">
-            <h2>¿Te interesa?</h2>
-            <p>Déjanos tu correo y sé el primero en saber cuándo lancemos.</p>
-            <button>¡Quiero saber más!</button>
-        </div>
+    <main>
+        <section class="en-vivo">
+            <h2>📺 Resultados en Vivo</h2>
+            <div class="marcadores">
+                <div class="marcador">
+                    <p><strong>PSG</strong> 2 - 1 <strong>Marseille</strong></p>
+                    <small>Minuto 78'</small>
+                </div>
+                <div class="marcador">
+                    <p><strong>Inter</strong> 0 - 0 <strong>Juventus</strong></p>
+                    <small>Minuto 62'</small>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid">
+            <div class="card partidos">
+                <h2>⚔️ Próximos Partidos</h2>
+                <div class="partido">
+                    <p><strong>Real Madrid</strong> vs <strong>Barcelona</strong></p>
+                    <p>15 noviembre 2025 - 21:00</p>
+                </div>
+                <div class="partido">
+                    <p><strong>Manchester City</strong> vs <strong>Liverpool</strong></p>
+                    <p>16 noviembre 2025 - 18:00</p>
+                </div>
+            </div>
+
+            <div class="card noticias">
+                <h2>📰 Últimas Noticias</h2>
+                <article>
+                    <h3>Messi marca un nuevo récord</h3>
+                    <p>El astro argentino alcanza una nueva marca goleadora histórica en la liga.</p>
+                    <a href="#">Leer más</a>
+                </article>
+
+                <article>
+                    <h3>Champions League: resultados de la jornada</h3>
+                    <p>Resumen completo de los partidos más destacados del día.</p>
+                    <a href="#">Leer más</a>
+                </article>
+            </div>
+        </section>
     </main>
+
+    <footer>
+        <p>© 2025 Fútbol Total | Desarrollado por [Tu Nombre]</p>
+    </footer>
+
+    <script>
+        const boton = document.getElementById('modo-btn');
+        boton.addEventListener('click', () => {
+            document.body.classList.toggle('oscuro');
+            boton.textContent = document.body.classList.contains('oscuro') ? '☀️ Modo Claro' : '🌙 Modo Oscuro';
+        });
+    </script>
 </body>
 </html>
